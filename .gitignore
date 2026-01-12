@@ -1,0 +1,23 @@
+# Build artifacts
+obj/
+fire_sim
+matrix_mul
+
+# Simulation Output
+output_step_*.bin
+output_step_*.dat
+simulation.mp4
+
+# Python
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
+
+# System
+.DS_Store
+
+# Generated Configs
+# config/dashboard.conf (Optional: exclude if we treat it as temp, but maybe keep directory)
